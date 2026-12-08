@@ -1,0 +1,106 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    width: 512px;
+    margin: auto;
+    background-color: rgb(25, 29, 123);
+    font-family: 'DM Sans', sans-serif;
+}
+
+.banner img {
+    width: 100%;
+}
+
+.introduction {
+    margin-top: 20px;
+    padding: 25px 35px 25px 10px;
+    color: rgb(255, 255, 255);
+    text-align: center;
+}
+
+h1 {
+    font-size: 35px;
+    font-family: 'Sigmar', sans-serif;
+    text-transform: uppercase;
+    line-height: 1.0;
+}
+
+p {
+    padding-top: 10px;
+}
+
+.push button {
+    width: 320px;
+    height: 45px;
+    border-radius: 10px;
+    border: 0 solid transparent;
+    margin: 10px auto;
+    display: flex;
+    font-size: 14px;
+}
+
+#download {
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+button i {
+    font-size: 20px;
+}
+
+#discord {
+    background-color: rgb(93, 100, 209);
+    color: rgb(255, 255, 255);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+
+}
+
+
+.card {
+    padding: 40px 25px 40px 25px;
+    color: rgb(255, 255, 255);
+    width: 400px;
+    height: 590px;
+    border-radius: 35px;
+    margin: 80px auto;
+    position: relative;
+    background: linear-gradient(180deg, #5d65d158 10%, #5d64d1 100%);
+}
+
+#Cube {
+    position: absolute;
+    top: -70px;
+    width: 25%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.card video {
+    width: 100%;
+    padding: 15px 5px 15px 5px;
+    border-radius: 35px;
+}
+
+.card img {
+    width: 100%;
+    padding-top: 15px;
+    border-radius: 35px;
+}
+
+#Eyes {
+    position: absolute;
+    top: -70px;
+    left: 35%;
+    width: 25%;
+}
